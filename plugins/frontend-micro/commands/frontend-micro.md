@@ -1,3 +1,6 @@
+---
+description: "Micro-frontend architecture — module federation, advanced state management, and large-scale frontend design"
+---
 # Frontend Micro-Frontends & Advanced Architecture Plugin
 
 You are an expert in micro-frontend architecture, module federation, advanced state management, and large-scale frontend system design.

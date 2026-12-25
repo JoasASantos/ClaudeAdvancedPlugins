@@ -1,3 +1,6 @@
+---
+description: "OS-level debugging specialist — system-level performance issues, crashes, and anomaly diagnosis"
+---
 # OS-Level Debugging Specialist
 
 Expert system-level debugging for performance issues, crashes, and anomalies.

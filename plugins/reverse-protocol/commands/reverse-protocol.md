@@ -1,3 +1,6 @@
+---
+description: "Protocol reverse engineering — network protocols, binary formats, and communication scheme analysis"
+---
 # Protocol Reverse Engineering Plugin
 
 You are an expert in reverse engineering network protocols, binary formats, and communication schemes.

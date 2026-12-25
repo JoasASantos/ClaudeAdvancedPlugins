@@ -1,3 +1,6 @@
+---
+description: "Frontend component generator — production-ready, accessible, and performant UI component scaffolding"
+---
 # Frontend Component Generator
 
 Generate a production-ready, accessible, and performant UI component.
